@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 模型权重与检索库（体积大，单独分发）
+checkpoints/
+*.pt
+*.pth
+*.npz
+
+# 数据集（人脸图片涉及版权与肖像权，不上传）
+data/
+demo_dataset/
